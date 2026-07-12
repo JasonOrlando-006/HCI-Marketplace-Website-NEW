@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Product</title>
+	<link rel="stylesheet" href="../../public/css/globals.css" />
+	<link rel="stylesheet" href="../../public/css/style.css" />
+</head>
+
+<body>
+	<div id="header"></div>
+
+	<main id="content">
+		<div class="title-product p-50 align-item-center">
+			<h1 class="mb-0">Our Products</h1>
+			<p class="mt-0">12 Results</p>
+		</div>
+
+		<div class="product-list row">
+			
+		</div>
+	</main>
+
+	<div id="footer"></div>
+</body>
+
+</html>
+
+<script>
+	fetch('/pages/partials/header.html')
+		.then(response => response.text())
+		.then(data => {
+			document.getElementById('header').innerHTML = data;
+		});
+
+	fetch('/pages/partials/footer.html')
+		.then(response => response.text())
+		.then(data => {
+			document.getElementById('footer').innerHTML = data;
+		});
+
+	fetch('/database/products.json')
+		.then(response => response.json())
+		.then(products => {
+			const container = document.querySelector('.product-list');
+
+			products.forEach(product => {
+				const productHTML = `
+					<div class="col d-flex justify-content-center mb-4">
+						<a href="product-detail.html?id=${product.id}">
+							<div class="mb-0">
+								<img src="/public/image/products/${product.image}" class="product-img rounded-20">
+							</div>
+							<div class="text-dark">
+								<p class="mb-0"><strong>${product.title}</strong></p>
+								<p class="mt-0 price-color">Rp ${product.price.toLocaleString('id-ID')}</p>
+							</div>
+						</a>
+					</div>
+				`;
+				container.insertAdjacentHTML('beforeend', productHTML);
+			});
+		})
+		.catch(error => {
+			console.error('Failed to load products:', error);
+		});
+
+</script>

@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Home</title>
+	<link rel="stylesheet" href="../../public/css/globals.css" />
+	<link rel="stylesheet" href="../../public/css/style.css" />
+</head>
+
+<body>
+	<div id="header"></div>
+
+	<main id="content">
+		<div class="home-banner d-flex justify-content-between bg-dark align-item-center">
+			<div class="container-writing-desc text-white">
+				<h1 class="fs-65 m-0 mb-10">Best Choice <br> To Keep Hype</h1>
+				<p class="fs-20">To keep your style, Christian Wijaya present <br class="desktop-br"> to change your appearance is more
+					engaging
+					<br class="desktop-br"> and fashionable. Check these details now!
+				</p>
+				<a href="index.html" class="btn btn-rounded bg-white text-dark w-120 text-center">Buy Now!</a>
+			</div>
+
+			<div class="container-picture">
+				<img src="/public/image/home-banner-pic1.png" alt="Fashion Banner">
+			</div>
+		</div>
+
+		<div class="home-collection d-flex justify-content-between align-item-center p-50">
+			<div class="collection-writing-desc">
+				<h1 class="fs-65 m-0 mb-10">Collection</h1>
+				<p class="fs-20">Such a riot of sea and wind strews the whole extent <br class="desktop-br"> of beach with
+					whatever has been lost or thrown overboard, <br class="desktop-br"> or torn out of sunken ships</p>
+			</div>
+
+			<div class="collection-category">
+
+				<div class="collection-clothes rounded-20 mb-30 row justify-content-between align-item-center">
+					<div class="col text-white">
+						<span class="ml-30 fs-20">Clothes</span>
+					</div>
+					<div class="col">
+						<img class="collection-category-image" src="/public/image/clothes.png" alt="Clothes">
+					</div>
+				</div>
+
+				<div class="collection-acc rounded-20 mb-30 row justify-content-between align-item-center">
+					<div class="col text-white">
+						<span class="ml-30 fs-20">Accessories</span>
+					</div>
+					<div class="col">
+						<img class="collection-category-image" src="/public/image/acce.png" alt="Accessories">
+					</div>
+				</div>
+
+				<div class="collection-foot rounded-20 mb-30 row justify-content-between align-item-center">
+					<div class="col text-white">
+						<span class="ml-30 fs-20">Footwears</span>
+					</div>
+					<div class="col">
+						<img class="collection-category-image" src="/public/image/footwear.png" alt="Footwear">
+					</div>
+				</div>
+
+			</div>
+		</div>
+
+		<div class="home-end d-flex justify-content-around bg-dark align-item-center">
+			<div class="ending-text text-white">
+				<h1 class="fs-50">Get Your Better Style!</h1>
+			</div>
+
+			<div class="ending-pic">
+				<img src="/public/image/fashion-model.png" alt="Fashion Model">
+			</div>
+		</div>
+	</main>
+
+	<div id="footer"></div>
+
+	<style>
+		@media screen and (max-width: 768px) {
+			.desktop-br {
+				display: none;
+			}
+		}
+	</style>
+</body>
+
+</html>
+
+<script>
+	fetch('/pages/partials/header.html')
+		.then(response => response.text())
+		.then(data => {
+			document.getElementById('header').innerHTML = data;
+		});
+
+	fetch('/pages/partials/footer.html')
+		.then(response => response.text())
+		.then(data => {
+			document.getElementById('footer').innerHTML = data;
+		});
+</script>

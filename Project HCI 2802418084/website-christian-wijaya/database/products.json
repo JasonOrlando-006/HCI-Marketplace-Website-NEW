@@ -1,0 +1,86 @@
+[
+  {
+    "id": 1,
+    "image": "1.png",
+    "title": "Kemeja Lengan Pendek Nirved Pria - Black",
+    "price": 227900,
+    "description": "Kemeja lengan pendek dengan motif modern, cocok untuk gaya kasual sehari-hari."
+  },
+  {
+    "id": 2,
+    "image": "2.png",
+    "title": " Kemeja Batik Pria Lengan Pendek Radithya - White",
+    "price": 259000,
+    "description": "Kemeja batik putih elegan, memadukan tradisi dan gaya kontemporer."
+  },
+  {
+    "id": 3,
+    "image": "3.png",
+    "title": "Striped Shirt",
+    "price": 289000,
+    "description": "Kemeja garis-garis klasik yang memberi kesan rapi dan stylish."
+  },
+  {
+    "id": 4,
+    "image": "4.png",
+    "title": "Textured Overshirt",
+    "price": 1999900,
+    "description": "Overshirt dengan tekstur unik, memberikan tampilan premium dan hangat."
+  },
+  {
+    "id": 5,
+    "image": "5.png",
+    "title": "Celana Chino Panjang Pria Slim Fit Stretch Jeans Putih",
+    "price": 245000,
+    "description": "Celana chino putih slim fit, elastis dan nyaman dipakai seharian."
+  },
+  {
+    "id": 6,
+    "image": "6.png",
+    "title": "Celana Panjang Jeans Slim Fit Biru Muda Denim Pants Pria",
+    "price": 239000,
+    "description": "Jeans biru muda slim fit dengan bahan denim berkualitas tinggi."
+  },
+  {
+    "id": 7,
+    "image": "7.png",
+    "title": "Ripped Black Jeans",
+    "price": 275000,
+    "description": "Jeans hitam robek gaya streetwear yang trendi dan berani."
+  },
+  {
+    "id": 8,
+    "image": "8.png",
+    "title": "Slim Fit Suit Trousers",
+    "price": 265000,
+    "description": "Celana jas slim fit untuk tampilan formal dan profesional."
+  },
+  {
+    "id": 9,
+    "image": "9.jpg",
+    "title": "Fulton Studded Moccasin Brown",
+    "price": 219000,
+    "description": "Sepatu moccasin coklat dengan detail studded, nyaman dan elegan."
+  },
+  {
+    "id": 10,
+    "image": "10.png",
+    "title": "Keeper Leather Loafers",
+    "price": 249000,
+    "description": "Loafers kulit klasik dengan desain simpel dan mewah."
+  },
+  {
+    "id": 11,
+    "image": "11.png",
+    "title": "Oversized Everest Silver-Tone and Leather Watch",
+    "price": 232000,
+    "description": "Jam tangan oversized bergaya maskulin dengan tali kulit asli."
+  },
+  {
+    "id": 12,
+    "image": "12.png",
+    "title": "Perhiasan set Cincin/Gelang/Anting/Kalung Aksesori Wanita Asli",
+    "price": 258000,
+    "description": "Set perhiasan wanita elegan untuk melengkapi penampilan mewah Anda."
+  }
+]

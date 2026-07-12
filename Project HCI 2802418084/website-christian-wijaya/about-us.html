@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>About Us</title>
+	<link rel="stylesheet" href="../../public/css/globals.css" />
+	<link rel="stylesheet" href="../../public/css/style.css" />
+</head>
+
+<body>
+	<div id="header"></div>
+
+	<main id="content">
+        <div class="title-aboutus align-item-center">
+            <h1 class="text-center fs-40">About Us</h1>
+        </div>
+
+        <div class="core-aboutus align-item-center justify-content-around row">
+            <div class="col" style="text-align: right;">
+				<img src="/public/image/aboutus.png">
+			</div>
+			<div class="col">
+				<div style="max-width: 500px;">
+					Christian Wijaya is a luxury fashion brand founded in 2015, known for its timeless elegance and modern style. We create high-end clothing, accessories, and footwear that combine classic design with contemporary innovation.
+					Each piece is crafted with care using premium materials and attention to detail. Our brand is favored by celebrities, trendsetters, and fashion lovers who seek bold yet refined fashion.
+					We believe in sustainable luxury and use eco-friendly practices in our production. Whether it's a custom gown or a statement accessory, every item blends tradition and modern craftsmanship.
+					Our goal is to grow Christian Wijaya into a world-class symbol of elegance, quality, and responsible fashion.
+				</div>
+			</div>
+        </div>
+	</main>
+
+	<div id="footer"></div>
+</body>
+
+</html>
+
+<script>
+	fetch('/pages/partials/header.html')
+		.then(response => response.text())
+		.then(data => {
+			document.getElementById('header').innerHTML = data;
+		});
+
+	fetch('/pages/partials/footer.html')
+		.then(response => response.text())
+		.then(data => {
+			document.getElementById('footer').innerHTML = data;
+		});
+</script>

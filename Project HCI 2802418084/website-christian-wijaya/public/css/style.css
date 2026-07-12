@@ -1,0 +1,269 @@
+/* Desktop styles (existing) */
+.header-logo{
+    width: 80px;
+}
+
+.container-menu{
+    gap: 50px;
+}
+
+.container-header{
+    padding: 10px 50px;
+}
+
+.navbar-menu{
+    
+}
+
+.footer-logo{
+    width: 150px;
+}
+
+.container-footer{
+    padding: 30px 50px;
+}
+
+.contact-us{
+    margin-bottom: 3px;
+}
+
+.navbar-footer-menu{
+
+}
+
+.container-contact-us{
+    padding: 0px 190px 0px 0px;
+}
+
+.container-menu-footer{
+    flex-grow: 0.6;
+}
+
+.home-banner{
+    padding: 50px;
+}
+
+.container-writing-desc{
+    margin-left: 5px;
+}
+
+.collection-clothes{
+    background-color: #3B8A8C;
+}
+
+.collection-acc{
+    background-color: #E49C04;
+}
+
+.collection-foot{
+    background-color: #25B4C9;
+}
+
+.collection-category{
+    min-width: 500px;
+}
+
+.collection-category-image{
+    max-width: 110px;
+}
+
+.registration-form{
+    max-width: 400px;
+}
+
+.product-img {
+  width: 300px;
+  height: 450px;
+  object-fit: cover;
+  border-radius: 20px;
+}
+
+.product-list{
+    padding: 0px 70px !important;
+    gap: 10px;
+}
+
+.price-color{
+    color: #FFBE16;
+}
+
+.cart-btn{
+    background-color: #FFBE16;   
+}
+
+/* Mobile Responsive Styles */
+@media screen and (max-width: 768px) {
+    /* Header */
+    .header-logo {
+        width: 60px;
+    }
+    
+    .container-header {
+        padding: 10px 20px;
+    }
+    
+    .container-menu {
+        gap: 20px;
+        flex-wrap: wrap;
+    }
+    
+    /* Footer */
+    .footer-logo {
+        width: 120px;
+    }
+    
+    .container-footer {
+        padding: 20px;
+        flex-direction: column;
+        gap: 20px;
+    }
+    
+    .container-contact-us {
+        padding: 0;
+        text-align: center;
+    }
+    
+    .container-menu-footer {
+        flex-grow: unset;
+        width: 100%;
+    }
+    
+    /* Home Banner */
+    .home-banner {
+        padding: 20px;
+        flex-direction: column;
+        text-align: center;
+        gap: 30px;
+    }
+    
+    .container-writing-desc {
+        margin-left: 0;
+        order: 2;
+    }
+    
+    .container-picture {
+        order: 1;
+    }
+    
+    .container-picture img {
+        max-width: 100%;
+        height: auto;
+    }
+    
+    /* Collection Section */
+    .home-collection {
+        padding: 20px;
+        flex-direction: column;
+        gap: 30px;
+    }
+    
+    .collection-writing-desc {
+        text-align: center;
+    }
+    
+    .collection-category {
+        min-width: unset;
+        width: 100%;
+    }
+    
+    .collection-category-image {
+        max-width: 80px;
+    }
+    
+    /* Home End Section */
+    .home-end {
+        flex-direction: column;
+        padding: 30px 20px;
+        text-align: center;
+        gap: 20px;
+    }
+    
+    .ending-pic img {
+        max-width: 100%;
+        height: auto;
+    }
+    
+    /* Product List */
+    .product-list {
+        padding: 0px 20px !important;
+        gap: 20px;
+    }
+    
+    .product-img {
+        width: 100%;
+        max-width: 280px;
+        height: 350px;
+    }
+    
+    /* Title sections */
+    .title-product {
+        padding: 20px;
+        text-align: center;
+    }
+    
+    .title-aboutus {
+        padding: 20px;
+    }
+    
+    /* About Us */
+    .core-aboutus {
+        flex-direction: column;
+        padding: 20px;
+        gap: 30px;
+    }
+    
+    .core-aboutus .col {
+        text-align: center !important;
+    }
+    
+    .core-aboutus img {
+        max-width: 100%;
+        height: auto;
+    }
+    
+    /* Registration Form */
+    .registration-form {
+        max-width: 100%;
+        margin: 0 20px;
+    }
+}
+
+/* Small Mobile Devices */
+@media screen and (max-width: 480px) {
+    .header-logo {
+        width: 50px;
+    }
+    
+    .container-header {
+        padding: 8px 15px;
+    }
+    
+    .home-banner {
+        padding: 15px;
+    }
+    
+    .home-collection {
+        padding: 15px;
+    }
+    
+    .product-list {
+        padding: 0px 15px !important;
+    }
+    
+    .product-img {
+        height: 300px;
+    }
+    
+    .collection-category-image {
+        max-width: 60px;
+    }
+    
+    .title-product,
+    .title-aboutus {
+        padding: 15px;
+    }
+    
+    .core-aboutus {
+        padding: 15px;
+    }
+}

@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Event</title>
+	<link rel="stylesheet" href="../../public/css/globals.css" />
+	<link rel="stylesheet" href="../../public/css/style.css" />
+</head>
+
+<body>
+	<div id="header"></div>
+
+	<main id="content">
+		<div class="title-event align-item-center">
+			<h1 class="text-center fs-40">Registration</h1>
+		</div>
+
+		<div class="d-flex justify-content-center">
+			<form class="registration-form w-full">
+				<div class="mb-20">
+					<label>Email Address</label>
+					<input type="text" class="input-form w-full mt-10" id="email">
+				</div>
+				<div class="mb-20">
+					<label for="fullName">Full Name</label>
+					<input type="text" class="input-form w-full mt-10" id="fullName">
+				</div>
+				<div class="mb-20 row">
+					<div class="col pl-0">
+						<label for="birthDate">Birth Date</label>
+						<input type="date" class="input-form w-full mt-10" id="birthDate">
+					</div>
+					<div class="col pr-0">
+						<label for="gender">Gender</label>
+						<select class="input-form w-full mt-10" id="gender">
+							<option value="">Select Gender</option>
+							<option value="Male">Male</option>
+							<option value="Female">Female</option>
+						</select>
+					</div>
+				</div>
+				<div class="mb-20">
+					<input type="checkbox" id="terms">
+					<label for="terms">I have read and agree to the Terms and Conditions</span>
+				</div>
+				<button class="btn btn-rounded bg-dark text-white w-full text-center" type="submit">Submit</button>
+			</form>
+		</div>
+
+
+	</main>
+
+	<div id="footer"></div>
+</body>
+
+</html>
+
+<script>
+	fetch('/pages/partials/header.html')
+		.then(response => response.text())
+		.then(data => {
+			document.getElementById('header').innerHTML = data;
+		});
+
+	fetch('/pages/partials/footer.html')
+		.then(response => response.text())
+		.then(data => {
+			document.getElementById('footer').innerHTML = data;
+		});
+</script>
+
+
+<script>
+	const form = document.querySelector('.registration-form');
+
+	form.addEventListener('submit', function (event) {
+		event.preventDefault();
+
+		// Ambil nilai input
+		const email = document.getElementById('email').value.trim();
+		const fullName = document.getElementById('fullName').value.trim();
+		const birthDate = document.getElementById('birthDate').value;
+		const gender = document.getElementById('gender').value;
+		const terms = document.getElementById('terms').checked;
+
+		// Validasi Email
+		if (email === '' || !email.includes('@')) {
+			alert('Please enter a valid email address.');
+			return;
+		}
+
+		// Validasi Full Name
+		if (fullName.length < 3) {
+			alert('Full name must be at least 3 characters long.');
+			return;
+		}
+
+		// Validasi Birth Date
+		const today = new Date();
+		const birth = new Date(birthDate);
+		if (birthDate === '' || birth > today) {
+			alert('Please enter a valid birth date.');
+			return;
+		}
+
+		// Validasi Gender
+		if (gender === '') {
+			alert('Please select your gender.');
+			return;
+		}
+
+		// Validasi Terms and Conditions
+		if (!terms) {
+			alert('You must agree to the terms and conditions.');
+			return;
+		}
+
+		// Jika semua validasi lolos
+		alert('Registration successful!');
+		form.submit(); // submit form jika semua valid
+	});
+</script>
